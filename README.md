@@ -32,7 +32,7 @@ See [docs/01-statement.md](./docs/01-statement.md) for details.
 
 *Privacy note: Raw exports, personal contact details, and organization names without explicit publication consent are excluded from this public repository.*
 
-## Team
+## Team 10
 
 - Melvin Becue
 - Peughouia Ange Fred
