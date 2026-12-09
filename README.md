@@ -1,47 +1,39 @@
 # StagePilot
 
-> **Projet fil-rouge 2027** · Master Tech-Lead/CTO · HETIC  
-> **Jalon 1 (J1)** — Problème, terrain et marché
+Capstone Project 2027, Master Tech-Lead/CTO, HETIC.  
+Milestone 1 (M1): Problem, Field Research, and Market.
 
----
+## Milestone 1 Scope
 
-## 🎯 Objectif du Jalon 1
+This repository holds the business alignment documentation for Milestone 1. The goal at this stage is to prove that the problem exists, that it is serious, and that we know who experiences it. Technical architecture and implementation details are intentionally kept out of scope for now.
 
-Ce dépôt structure la documentation d'alignement business du **Jalon 1** : démontrer que le problème **existe**, qu'il est **grave** et que nous savons **qui le subit** (hors périmètre technique à ce stade).
+## Summary
 
----
+- **Problem:** Technical managers and production coordinators at small concert venues, independent production companies, and small festivals struggle to coordinate equipment and preparation schedules for multi-artist shows because artist requirements circulate across uncoordinated PDFs, emails, WhatsApp messages, and spreadsheets, costing them over 10 hours of manual coordination per event (plus 15 to 60 minutes lost per incident), emergency rental costs, and delays in front of the audience.
+- **Solution:** StagePilot is a web platform that enables technical managers and production teams to plan multi-artist concerts without errors by collecting structured requirements, automatically detecting equipment and scheduling conflicts against available inventory, and sharing one up-to-date schedule.
 
-## 📌 Synthèse — L'Énoncé
+*Note: Time and cost estimates come from our initial exploratory data and will be refined as ongoing interviews progress.*
 
-- **Problème** : Les régisseurs et coordinateurs techniques de petites salles de concert, productions indépendantes et petits festivals peinent à coordonner le matériel et les horaires de préparation des artistes, parce que les demandes circulent entre PDF, mails, WhatsApp et tableurs jamais synchronisés, ce qui leur coûte **plus de 10 heures de coordination manuelle par événement** *(et 15 à 60 min perdues par incident)*, des surcoûts de location en urgence et des retards devant le public.
-- **Solution** : **StagePilot** est une plateforme web qui permet aux régisseurs et équipes de production d'anticiper et de coordonner sans erreur la préparation d'un concert multi-artistes grâce à la collecte structurée des besoins, la détection automatique des conflits de matériel ou d'horaires par rapport au stock disponible, et le partage d'un planning unique à jour.
+See [docs/01-statement.md](./docs/01-statement.md) for details.
 
-> *Les ordres de grandeur chiffrés sont exploratoires et seront affinés au fil des entretiens en cours.*
+## Milestone 1 Documentation
 
-👉 Voir le détail dans [docs/01-enonce.md](./docs/01-enonce.md).
+| Artifact | Content | Link |
+|----------|---------|------|
+| Problem & Solution Statement | Two sentences covering the problem (who, what, cause, cost) and the solution | [docs/01-statement.md](./docs/01-statement.md) |
+| Field Evidence | Half-page synthesis based on real people and ongoing interviews | [docs/02-field-evidence.md](./docs/02-field-evidence.md) |
+| Stakeholders | Visual map of roles (affected, decider, payer, influencer) | [docs/03-stakeholders.md](./docs/03-stakeholders.md) |
+| Competitive Landscape | 2D positioning matrix, comparison table (up to 6 alternatives), and summary | [docs/04-competitive-landscape.md](./docs/04-competitive-landscape.md) |
 
----
+### Field Research Templates
 
-## 📚 Documentation du Jalon 1
+- [Interview Guide (The Mom Test) & Notes Template](./docs/field/interview-guide.md)
+- [Field Survey Questions (24 items)](./docs/field/survey.md)
 
-| # | Artefact | Barème | Contenu | Lien |
-|---|----------|--------|---------|------|
-| 1 | **Énoncé** | 3 pts | Deux phrases : problème (Qui, quoi, cause, coût) et solution | [docs/01-enonce.md](./docs/01-enonce.md) |
-| 2 | **Preuves terrain** | 5 pts | Synthèse terrain (demi-page) basée sur de vraies personnes | [docs/02-preuves-terrain.md](./docs/02-preuves-terrain.md) |
-| 3 | **Parties prenantes** | 3 pts | Carte visuelle des acteurs (Subit, Décide, Paie, Influence) | [docs/03-parties-prenantes.md](./docs/03-parties-prenantes.md) |
-| 4 | **Paysage concurrentiel** | 4 pts | Matrice 2D, tableau comparatif (≤ 6 alternatives) et synthèse | [docs/04-paysage-concurrentiel.md](./docs/04-paysage-concurrentiel.md) |
+*Privacy note: Raw exports, personal contact details, and organization names without explicit publication consent are excluded from this public repository.*
 
-### 📎 Annexes méthodologiques (publiques)
+## Team
 
-- [Guide d'entretien (*The Mom Test*) & modèle de compte rendu](./docs/terrain/guide-entretien.md)
-- [Trame du questionnaire terrain (24 questions)](./docs/terrain/questionnaire.md)
-
-> 🔒 **Confidentialité** : Les exports bruts, contacts et noms de structures n'ayant pas donné leur accord de publication ne figurent pas dans ce dépôt public.
-
----
-
-## 👥 Équipe
-
-- **Melvin Becue**
-- **Peughouia Ange Fred**
-- **Tsiory Nobel Patrice**
+- Melvin Becue
+- Peughouia Ange Fred
+- Tsiory Nobel Patrice
