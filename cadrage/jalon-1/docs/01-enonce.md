@@ -12,4 +12,4 @@ StagePilot est une plateforme web qui permet aux régisseurs et équipes de prod
 
 ---
 
-*Statut des chiffres : Les ordres de grandeur actuels (plus de 10 heures par événement, 15 à 60 minutes par incident) proviennent de notre phase exploratoire initiale et peuvent évoluer (notamment pour préciser les surcoûts en euros des locations d'urgence) à mesure que nos entretiens terrain se poursuivent. Voir [docs/02-preuves-terrain.md](./docs/02-preuves-terrain.md).*
+*Statut des chiffres : Les ordres de grandeur actuels (plus de 10 heures par événement, 15 à 60 minutes par incident) proviennent de notre phase exploratoire initiale et peuvent évoluer (notamment pour préciser les surcoûts en euros des locations d'urgence) à mesure que nos entretiens terrain se poursuivent. Voir [docs/02-preuves-terrain.md](./02-preuves-terrain.md).*

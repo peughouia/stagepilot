@@ -20,7 +20,7 @@ flowchart LR
     R -- "> 10 h / événement" --> DT
     A -. "risque refus formulaires" .-> DT
     DT -- "validation outil" --> DG
-    DG == "abonnement (à valider)" ==> SP
+    DG == "abonnement" ==> SP
 
     classDef subit fill:#fdecec,stroke:#d9534f,color:#1f2937,stroke-width:1.5px;
     classDef decide fill:#e6f6f2,stroke:#0f766e,color:#1f2937,stroke-width:1.5px;

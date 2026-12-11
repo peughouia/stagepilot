@@ -36,10 +36,6 @@
 | 1 | Questionnaire (exploratoire) | Profil A : Régisseur général (grand festival multi-scènes) | < 1/mois, 9+ artistes | > 10 h | À chaque événement (30-60 min/incident) | Nouvelle fiche technique envoyée quelques heures avant passage avec micros HF, in-ears et backline différents. | Exploratoire, anonyme |
 | 2 | Questionnaire (exploratoire) | Profil B : Régisseur général (grand festival international) | < 1/mois, 9+ artistes | > 10 h | Souvent (15-30 min/incident) | Backline différent à l'arrivée ; besoin d'une vision multi-scènes et d'un suivi de versions. | Exploratoire, anonyme |
 | 3 | Questionnaire (exploratoire) | Profil C : Organisateur / Régisseur général et son (festival indépendant) | 1-3/mois, 9+ artistes | > 10 h | À chaque événement (15-30 min/incident) | Besoin Auto-Tune et tonalités non annoncé avant balance ; artistes émergents sans rider ; satisfaction 2/5. | Exploratoire, anonyme |
-| 4 | Entretien à venir | À compléter | - | - | - | - | Planifié |
-| 5 | Entretien à venir | À compléter | - | - | - | - | Planifié |
-
-*Pour ajouter un nouveau retour : ajouter une ligne au tableau ci-dessus, mettre à jour le compteur `n` dans les sections 1 et 2, et archiver les notes anonymisées avec le modèle de compte rendu.*
 
 ## Annexes méthodologiques (publiques)
 
