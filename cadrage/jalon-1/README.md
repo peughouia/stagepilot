@@ -32,8 +32,24 @@ See [docs/01-statement.md](./docs/01-statement.md) for details.
 
 *Privacy note: Raw exports, personal contact details, and organization names without explicit publication consent are excluded from this public repository.*
 
+## Open-Source & Build vs. Contribute
+
+Following our audit of **SoundDocs** (effectively end-of-life, single maintainer, hosted app shut down in September 2026, and no venue inventory or conflict detection), we decided to build StagePilot as a new **GNU AGPL-3.0** open-source project while maintaining license and format compatibility with SoundDocs. See [docs/04-competitive-landscape.md](./docs/04-competitive-landscape.md) for the full comparison.
+
 ## Team 10
 
 - Melvin Becue
 - Peughouia Ange Fred
 - Tsiory Nobel Patrice
+
+## AI Usage Declaration
+
+- **Competitive Landscape (Tsiory Nobel Patrice):** Claude (Anthropic) was used to research and verify sources and to format the visuals. The scores, axes, and decision were reviewed and validated by the team.
+- **Problem & Solution Statement, Stakeholders, and Documentation (Peughouia Ange Fred):** Gemini (Google) was used to refine the problem and solution statement for quick, clear comprehension, generate Mermaid diagrams, structure and translate the repository documentation into English, and check overall alignment with the Milestone 1 roadmap. All deliverables, diagrams, and wording were reviewed and validated by the team.
+- **Field Evidence and Research Templates (Melvin Becue):** ChatGPT was used to help structure the deliverables, prepare the survey, and produce editable files. The hypotheses, competitive positioning, and wording were reviewed and validated by the team, and the field data was genuinely collected.
+
+## Contribution and Critical Review
+
+- [Melvin Becue](./melvin-becue-contribution.md)
+- [Peughouia Ange Fred](./ange-fred-peughouia-contribution.md)
+- [Tsiory Nobel Patrice](./tsiory-patrice-contribution.md)

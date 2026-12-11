@@ -20,7 +20,7 @@ flowchart LR
     R -- "> 10 h / event" --> DT
     A -. "risk of rejecting forms" .-> DT
     DT -- "tool approval" --> DG
-    DG == "subscription (TBD)" ==> SP
+    DG == "subscription" ==> SP
 
     classDef affected fill:#fdecec,stroke:#d9534f,color:#1f2937,stroke-width:1.5px;
     classDef decider fill:#e6f6f2,stroke:#0f766e,color:#1f2937,stroke-width:1.5px;

@@ -45,11 +45,14 @@ stagepilot/
 ├── README.md                          # General project presentation (this file)
 └── cadrage/
     └── jalon-1/                       # Milestone 1: Problem, Field Research & Market
-        ├── README.md                  # Milestone 1 overview & scope
+        ├── README.md                  # Milestone 1 overview, AI declaration & contributions
+        ├── ange-fred-peughouia-contribution.md # Individual contribution & critical review
+        ├── melvin-becue-contribution.md        # Individual contribution & critical review
+        ├── tsiory-patrice-contribution.md      # Individual contribution & critical review
         └── docs/
-            ├── 01-statement.md        # Problem & solution statement
-            ├── 02-field-evidence.md   # Field research findings & ongoing log
-            ├── 03-stakeholders.md     # Stakeholder map
+            ├── 01-statement.md             # Problem & solution statement
+            ├── 02-field-evidence.md        # Field research findings & ongoing log
+            ├── 03-stakeholders.md          # Stakeholder map
             ├── 04-competitive-landscape.md # Positioning, benchmark & build-vs-contribute
             └── field/
                 ├── interview-guide.md # Mom Test interview guide & notes template

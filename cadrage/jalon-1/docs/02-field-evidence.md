@@ -36,10 +36,6 @@
 | 1 | Survey (exploratory) | Profile A: Production Manager (large multi-stage festival) | < 1/month, 9+ artists | > 10 h | Every event (30-60 min/incident) | Updated technical sheet sent hours before stage time with different wireless mics, in-ears, and backline. | Exploratory, anonymous |
 | 2 | Survey (exploratory) | Profile B: Production Manager (large international festival) | < 1/month, 9+ artists | > 10 h | Often (15-30 min/incident) | Backline arrived different from advance specs; need better multi-stage visibility and version tracking. | Exploratory, anonymous |
 | 3 | Survey (exploratory) | Profile C: Organizer / Production & Sound Manager (independent festival) | 1-3/month, 9+ artists | > 10 h | Every event (15-30 min/incident) | Unannounced Auto-Tune and song keys discovered at soundcheck; emerging artists without riders; satisfaction 2/5. | Exploratory, anonymous |
-| 4 | Upcoming interview | To be added | - | - | - | - | Planned |
-| 5 | Upcoming interview | To be added | - | - | - | - | Planned |
-
-*To log a new entry: add a row to the table above, update the sample count `n` in sections 1 and 2, and store anonymized notes using the interview template.*
 
 ## Public Research Templates
 
